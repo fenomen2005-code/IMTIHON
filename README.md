@@ -6,9 +6,9 @@ Django REST Framework yordamida yozilgan Token Authentication asosidagi Blog API
 
 ## 📌 Loyiha haqida
 
-Bu backend API tizimi bo'lib, foydalanuvchilar quyidagilarni qila oladi:
+Bu backend API tizimi bolib foydalanuvchilar quyidagilarni qila oladi:
 
-- Ro'yxatdan o‘tish
+- Ro'yxatdan o'tish
 - Login qilish (token olish)
 - Profilni ko‘rish va yangilash
 - Blog post yaratish
